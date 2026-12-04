@@ -1,0 +1,38 @@
+LibrePrint for Ubuntu Touch: third-party components and their licences
+=======================================================================
+
+LibrePrint's own files (the QML interface, the Python backend in src/, and the helpers
+pdf2pwg, office2pdf and docscan) are free software under the GNU General Public License,
+version 3 (see LICENSE). Credits for earlier work this app builds on are in README.md.
+
+Included in the package (lib/aarch64-linux-gnu/), unmodified, from Ubuntu 24.04 (noble):
+
+  Poppler (libpoppler.so.134 and libpoppler-qt5.so.1, version 24.02.0, Ubuntu package
+  24.02.0-1ubuntu9.11, the PDF renderer behind pdf2pwg)
+    Copyright the Poppler authors, derived from Xpdf (Copyright Glyph & Cog, LLC)
+    GNU General Public License, version 2 or version 3 (some files Apache-2.0)
+    Homepage: https://poppler.freedesktop.org/
+    Source:   https://launchpad.net/ubuntu/+source/poppler/24.02.0-1ubuntu9.11
+    The full list of copyright holders is in the package's own file
+    /usr/share/doc/libpoppler134/copyright. The GPL texts are at
+    https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt and
+    https://www.gnu.org/licenses/gpl-3.0.txt
+
+  The source code for these two libraries is available from the Ubuntu archive at the
+  address above.
+
+Not included, taken from the phone's system when the app runs:
+  Qt 5.15 (LGPL-3.0), and the libraries Poppler loads (FreeType, fontconfig, libjpeg,
+  libpng, libtiff, OpenJPEG, Little CMS, zlib, curl, NSS), each under its own licence.
+
+Downloaded on request, not included in the package:
+  LibreOffice 26.8.3 (build 26.8.3.1) for Linux (aarch64 or x86_64, Debian packages),
+  Copyright The Document Foundation and contributors, Mozilla Public License 2.0, from
+  https://downloadarchive.documentfoundation.org/libreoffice/old/26.8.3.1/deb/
+  It is installed unmodified in the app's own data folder when the user taps Install in
+  Diagnostics, after its SHA-256 is checked against a value fixed in src/office.py.
+  Its own licence files are installed with it. "LibreOffice" and its logos are
+  trademarks of The Document Foundation. This is an unofficial use, not made or
+  endorsed by The Document Foundation.
+
+Python libraries: none, the backend uses only Python's standard library.

@@ -20,7 +20,7 @@ set(DESKTOP_FILE_NAME ${PROJECT_NAME}.desktop)
 
 configure_file(manifest.json.in ${CMAKE_CURRENT_BINARY_DIR}/manifest.json)
 install(FILES ${CMAKE_CURRENT_BINARY_DIR}/manifest.json DESTINATION ${CMAKE_INSTALL_PREFIX})
-install(FILES ${PROJECT_NAME}.apparmor ${PROJECT_NAME}.content-hub DESTINATION ${DATA_DIR})
+install(FILES ${PROJECT_NAME}.apparmor ${PROJECT_NAME}.content-hub LICENSE NOTICE DESTINATION ${DATA_DIR})
 
 install(DIRECTORY assets DESTINATION ${DATA_DIR})
 install(DIRECTORY src DESTINATION ${DATA_DIR} PATTERN "__pycache__" EXCLUDE)
